@@ -248,4 +248,8 @@ export const en = {
 	"settings.functionSettings.videoRecordSettings.keyDisplayDirection.vertical":
 		"Vertical",
 	"settings.hotKeySettings.fixedContent.fixedContentShowBorder": "Show Border",
+	"settings.functionSettings.screenshotSettings.dragSelectRectFromOutside":
+		"Quick Drag from Outside Selection",
+	"settings.functionSettings.screenshotSettings.dragSelectRectFromOutside.tip":
+		"When enabled, you can change the selection position by clicking directly.",
 };
